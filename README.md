@@ -91,8 +91,6 @@ Meters are classified as:
 
 ---
 
-## 📢 Interview Explanation (One Line)
-> *Built a Python-based electricity theft detection system using EDA, feature engineering, and rule-based anomaly detection.*
 
 ---
 
